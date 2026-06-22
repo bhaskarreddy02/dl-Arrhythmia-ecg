@@ -3,3 +3,21 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .vscode/
+# Datasets
+data/
+
+# Virtual environment
+ecg_env/
+
+# Model files
+*.keras
+*.h5
+
+# Numpy data
+*.npy
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
